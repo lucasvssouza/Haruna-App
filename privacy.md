@@ -2,7 +2,7 @@
 
 **Last updated December 30, 2026**
 
-**Operator** — [OPERATOR NAME]  
+**Operator** — Lucas Souza  
 **Privacy requests, corrections, deletion and security reports** — <haruna.app@hotmail.com>
 
 This policy covers the Haruna Discord bot, dashboard, API, background services and Haruna Play. It also applies if you belong to a server that uses Haruna and have never signed in to our dashboard or run a command.

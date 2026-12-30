@@ -2,7 +2,7 @@
 
 **Last updated December 30, 2026**
 
-**Operator** — [OPERATOR NAME]  
+**Operator** — Lucas Souza  
 **Support, safety reports and appeals** — <haruna.app@hotmail.com>
 
 These terms govern your use of Haruna, including the Discord bot, web dashboard, API and Haruna Play activity. “We” means the operator identified above. Haruna is an independent application. Discord does not operate or endorse it.
